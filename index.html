@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CountDown Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Countdown Timer</h1>
+
+    <div class="box">
+
+        
+        <div class="time-inputs">
+            <input type="number" id="hrsInput" placeholder="Hours">
+            <input type="number" id="minsInput" placeholder="Minutes">
+            <input type="number" id="timeInput" placeholder="Seconds">
+        </div>
+
+        <div class="btn-row">
+            <button id="startBtn">Start</button>
+            <button id="stopBtn">Stop</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+
+        <p id="showTime">Time: --</p>
+    </div>
+   <audio id="beepSound" src="https://actions.google.com/sounds/v1/alarms/beep_short.ogg"></audio>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
